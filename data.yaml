@@ -1,0 +1,5 @@
+train: C:/Users/alsto/Desktop/YOLO MODEL TESTING/datasets/images
+val: C:/Users/alsto/Desktop/YOLO MODEL TESTING/datasets/images
+nc: 2
+names: ['Tshirt', "Full Sleeves Shirt"]
+# TSHIRT IS NUMBER 0, FULL SLEEVES SHIRT IS NUMBER 1
