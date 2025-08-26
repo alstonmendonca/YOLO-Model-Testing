@@ -2,7 +2,7 @@ from ultralytics import YOLO
 import cv2
 
 # Load your trained YOLO model
-model = YOLO(r"C:\Users\alsto\Desktop\YOLO Model Testing\runs\detect\train5\weights\best.pt")  # Update path as needed
+model = YOLO(r"C:\Users\alsto\Desktop\YOLO Model Testing\runs\detect\train3\weights\best.pt")  # Update path as needed
 
 # Open default webcam
 cap = cv2.VideoCapture(0)
@@ -18,7 +18,7 @@ while True:
         break
 
     # Run prediction (pass BGR image)
-    results = model.predict(source=frame, conf=0.5, save=False, stream=True)
+    results = model.predict(source=frame, conf=0.65, save=False, stream=True)
 
     # Visualize results
     for result in results:
